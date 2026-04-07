@@ -8,11 +8,11 @@ This project refactors an insecure and poorly structured Express.js application 
 
 ## Issues in Original Code
 
-SQL Injection vulnerability
-Plain text password storage
-No input validation
-Monolithic structure (single file)
-Poor error handling
+* SQL Injection vulnerability
+* Plain text password storage
+* No input validation
+* Monolithic structure (single file)
+* Poor error handling
 
 ---
 
@@ -20,13 +20,13 @@ Poor error handling
 
 ## Security
 
-Password hashing using bcrypt
-SQL injection prevention using parameterized queries
+* Password hashing using bcrypt
+* SQL injection prevention using parameterized queries
 
 ## Architecture
 
-MVC pattern (routes → controller → service)
-Separation of concerns
+* MVC pattern (routes → controller → service)
+* Separation of concerns
 
 ## Validation
 
@@ -34,18 +34,18 @@ Input validation using express-validator
 
 ## Maintainability
 
-Modular folder structure
-Reusable service and utility layers
+* Modular folder structure
+* Reusable service and utility layers
 
 ---
 
 ## Tech Stack
 
-Node.js
-Express.js
-SQLite
-bcrypt
-express-validator
+* Node.js
+* Express.js
+* SQLite
+* bcrypt
+* express-validator
 
 ---
 
@@ -105,24 +105,24 @@ GET /api/users
 
 ## Security Enhancements Explained
 
-Replaced raw SQL queries with parameterized queries
-Implemented password hashing using bcrypt
-Added validation layer for request inputs
-Prevented duplicate users with unique constraints
+* Replaced raw SQL queries with parameterized queries
+* Implemented password hashing using bcrypt
+* Added validation layer for request inputs
+* Prevented duplicate users with unique constraints
 
 ---
 
 ## Design Decisions
 
-Used service layer for database operations
-Controllers handle business logic
-Routes handle request mapping
-Middleware used for validation
+* Used service layer for database operations
+* Controllers handle business logic
+* Routes handle request mapping
+* Middleware used for validation
 
 ---
 
 ## Future Improvements
 
-Add JWT authentication
-Add role-based access control
-Add unit and integration tests
+* Add JWT authentication
+* Add role-based access control
+* Add unit and integration tests
